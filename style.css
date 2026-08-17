@@ -1,0 +1,547 @@
+body {
+  margin: 0;
+  background-color: #fff8f1;
+  font-family: "Sen", sans-serif;
+}
+
+.logo {
+  width: 180px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+  background-color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+nav > ul {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+  color: rgb(235, 15, 15);
+}
+.loginBtn a {
+  background-color: red;
+  color: #ffffff;
+  padding: 10px 22px;
+  border-radius: 25px;
+  display: inline-block;
+}
+
+.loginBtn a:hover {
+  color: #ffffff;
+  background-color: #ff452b;
+  text-decoration: none;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+#home {
+  background-image: url("./assets/bgimage.jpg");
+  background-size: cover;
+  background-position: center;
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+}
+
+.homeContent {
+  max-width: 650px;
+  padding: 40px 80px;
+}
+
+#home h1 {
+  color: #252525;
+  font-size: 55px;
+  margin: 0 0 20px;
+  line-height: 1.2;
+}
+
+h2 {
+  text-align: center;
+  font-size: 40px;
+  font-weight: bold;
+  color: #252525;
+  font-family: "Archivo Black", sans-serif;
+}
+
+h3 {
+  text-align: center;
+}
+
+.homeContent > p {
+  font-size: 22px;
+  color: #171513;
+  margin: 0 0 30px;
+}
+
+.searchbar {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  border-radius: 8px;
+  border: 2px solid rgba(0, 0, 0, 0.12);
+  padding: 10px 16px;
+  max-width: 420px;
+}
+
+.searchbar > i {
+  color: #706b66;
+  margin-right: 10px;
+}
+
+.searchbar > input {
+  border: none;
+  outline: none;
+  flex: 1;
+  font-size: 15px;
+  height: 24px;
+}
+
+.homeBtn {
+  display: inline-block;
+  text-decoration: none;
+  color: white;
+  border-radius: 50px;
+  background-color: red;
+  padding: 12px 28px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 30px;
+}
+.homeBtn:hover {
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  background-color: #ff452b;
+}
+
+#category {
+  padding: 100px 20px;
+  background-image: url("https://static.vecteezy.com/system/resources/thumbnails/017/097/097/small/black-color-light-rays-background-free-photo.jpg");
+  background-size: cover;/* #1e242b*/
+}
+
+#category > h2 {
+  color: white;
+}
+
+.catCardContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 60px;
+}
+.catCard {
+  text-align: center;
+}
+
+.catImg {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.catCard > img:hover {
+  border: 2px solid white;
+  animation: myAnimation 1s;
+}
+
+.catCard > p {
+  margin-top: 20px;
+  font-weight: bold;
+  font-size: 20px;
+  color: white;
+}
+
+#restaurants {
+  padding: 100px 20px;
+  background-color: #fff8f1;
+}
+
+.restCardContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 60px;
+}
+
+.restCard {
+  width: 320px;
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.restCard:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(164, 34, 34, 0.12);
+}
+
+.restInfo > h3 {
+   font-family: "Archivo Black", sans-serif;
+  font-weight: bold;
+  font-size: 20px;
+}
+.restInfo {
+  text-align: center;
+  padding: 15px;
+}
+
+.restImg {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.rating {
+  display: flex;
+  justify-content: center;
+  gap: 45px;
+  align-items: center;
+  margin: 15px 0px;
+}
+
+.rating i {
+  color: #d4b207;
+  margin-right: 5px;
+}
+.rating span {
+  color: black;
+  font-size: 16px;
+  font-family: "poppins", sans-serif;
+  font-weight: bold;
+}
+
+.restInfo > p {
+  text-align: center;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #706b66;
+  margin: 10px 0 25px;
+}
+
+.menuBtn {
+  display: inline-block;
+  text-decoration: none;
+  color: white;
+  border-radius: 50px;
+  background-color: red;
+  padding: 12px 28px;
+  margin: 5px auto 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.menuBtn:hover {
+  background-color: #b93b22;
+}
+
+#offers {
+  background-color: red;
+  margin: 80px 0;
+  padding: 120px 20px;
+  text-align: center;
+  color: white;
+}
+
+.offerContainer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.offerHead {
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.offerImg {
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+}
+.offerContainer h2 {
+  color: #ffffff;
+  font-size: 70px;
+  margin: 0;
+}
+
+.offerContainer h3 {
+  font-size: 28px;
+  margin: 5px 0 15px;
+}
+
+.offerContainer > p {
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 500px;
+  margin: 0 0 25px;
+}
+
+.offerCode {
+  display: inline-block;
+  background-color: #f6d8c8;
+  color: #252525;
+  padding: 10px 20px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+}
+
+.offerBtn {
+  display: inline-block;
+  padding: 12px 30px;
+  border-radius: 25px;
+  background-color: #ffffff;
+  color: rgb(230, 0, 0);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.offerBtn:hover {
+  background-color: #fae4cd;
+}
+
+#about {
+  padding: 40px 20px;
+  text-align: center;
+  background-color: #fff8f1;
+}
+
+.aboutContent {
+  max-width: 600px;
+  margin: 20px auto 40px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #444;
+}
+
+.aboutCardContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.aboutCard {
+  border-radius: 12px;
+  padding: 30px 20px;
+  width: 220px;
+ 
+}
+
+
+.aboutCard:hover {
+  transform: translateY(-8px);
+  
+}
+
+.aboutCard i {
+  font-size: 36px;
+  color: red;
+  margin-bottom: 15px;
+}
+
+.aboutCard h3 {
+  font-size: 18px;
+  margin: 10px 0;
+  color: #252525;
+}
+
+.aboutCard p {
+  font-size: 12px;
+  color: #666;
+  margin: 0;
+}
+#contact {
+  padding: 80px 20px;
+  text-align: center;
+  background-color: #fff8f1;
+}
+
+.contactContent {
+  color: #444;
+  font-size: 18px;
+  margin: 15px auto 40px;
+  max-width: 500px;
+}
+
+.contactInfo {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 60px;
+}
+
+.contactItem {
+  width: 200px;
+}
+
+.contactItem{
+    border-radius: 12px;
+  padding: 30px 20px;
+  width: 220px;
+ 
+}
+
+.contactItem:hover{
+    transform: translateY(-8px);
+  
+}
+.contactItem i {
+  font-size: 28px;
+  color: red;
+  margin-bottom: 10px;
+}
+
+.contactItem h3 {
+  color: #252525;
+  margin: 8px 0;
+}
+
+.contactItem p {
+  color: #706b66;
+  margin: 0;
+  font-size: 14px;
+}
+
+
+
+.footerContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  
+  background-color: white;
+  padding: 60px 40px 40px;
+  font-size: 15px;
+}
+
+.footerContainer>img{
+    width:180px;
+    height:100px;
+}
+
+.footerContainer h3 {
+  text-align: left;
+  color: #706b66;
+  margin-bottom: 15px;
+}
+
+.footerLinks {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+
+.footerLinks a {
+  text-decoration: none;
+  color: #706b66;
+  margin-bottom: 10px;
+}
+
+.footerLinks a:hover {
+  color:crimson;
+}
+
+.footerCntItem{
+    display: flex;
+    gap:2px;
+  align-items: center;
+  color:#706b66;
+
+}
+
+.footerSocial {
+  min-width: 150px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.iconParent {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  align-items: center;
+}
+
+.iconContainer > a {
+  color: red;
+  font-size: 26px;
+}
+
+.iconContainer {
+  padding: 8px;
+  border-radius: 50%;
+}
+
+.iconContainer:hover {
+  background-color: #444;
+}
+.iconContainer > a:hover {
+  color: white;
+}
+
+.copyright {
+  text-align: center;
+  padding: 20px;
+  background-color: white;
+}
+
+.copyright p {
+  color: #706b66;
+  font-size: 13px;
+  margin: 0;
+}
+
+@keyframes myAnimation {
+  
+  from {
+    transform: scale(1.05);
+  }
+
+  to {
+    transform: scale(1.06);
+  }
+}
+
+section {
+  scroll-margin-top: 120px;
+}
+
+html {
+  scroll-behavior: smooth;
+}

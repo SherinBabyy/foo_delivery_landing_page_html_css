@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QuickBite | Delicious Food, Delivered to Your Door</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?wght@0,100..900;1,100..900&family=Archivo+Black&family=Sen:wght@400..800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
+      integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header>
+      <img class="logo" src="assets/logo.png" alt="QuickBite logo" />
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#restaurants">Restaurants</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li class="loginBtn"><a href="#login">Login</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section id="home">
+      <div class="homeContent">
+        <h1>
+          Delicious Food, <br />
+          Delivered to Your <br />
+          Door.
+        </h1>
+        <p>
+          Craving something delicious? Discover your 
+          favorite <br />meals and get them delivered fresh  and fast.
+        </p>
+
+        <div class="searchbar">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input
+            type="text"
+            placeholder="Search for restaurants or dishes"
+            size="50"
+          />
+        </div>
+        <a href="#category" class="homeBtn">Order Now</a>
+      </div>
+    </section>
+    <section id="category">
+      <h2>Browse By Category</h2>
+
+      <div class="catCardContainer">
+        <div class="catCard">
+          <img class="catImg" src="./assets/pizza.jpg" alt="pizza category" />
+          <p>Pizza</p>
+        </div>
+
+        <div class="catCard">
+          <img class="catImg" src="./assets/burger.jpg" alt="burger category" />
+          <p>Burgers</p>
+        </div>
+
+        <div class="catCard">
+          <img
+            class="catImg"
+            src="./assets/asian.jpg"
+            alt="asian food category"
+          />
+          <p>Asian</p>
+        </div>
+
+        <div class="catCard">
+          <img
+            class="catImg"
+            src="./assets/dessert.png"
+            alt="dessert category"
+          />
+          <p>Desserts</p>
+        </div>
+
+        <div class="catCard">
+          <img
+            class="catImg"
+            src="./assets/healthy2.png"
+            alt="healthy food category"
+          />
+          <p>Healthy</p>
+        </div>
+
+        <div class="catCard">
+          <img class="catImg" src="./assets/drinks.jpg" alt="drinks category" />
+          <p>Drinks</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="restaurants">
+      <h2>Popular Restaurants</h2>
+      <div class="restCardContainer">
+        <div class="restCard">
+          <img
+            class="restImg"
+            src="./assets/tot2.jpg"
+            alt="TOT - talk of town restaurant"
+          />
+          <div class="restInfo">
+            <h3>TOT - Talk of Town</h3>
+            <div class="rating">
+              <span><i class="fa-solid fa-star"></i>4.7</span>
+              <span> 30-40 mins</span>
+            </div>
+            <p>
+              Continental,Kerala <br />
+              Elamakkara, Kochi
+            </p>
+
+            <a href="#" class="menuBtn">View Menu</a>
+          </div>
+        </div>
+
+        <div class="restCard">
+          <img
+            class="restImg"
+            src="./assets/starbucks.jpg"
+            alt="starbucks coffee"
+          />
+          <div class="restInfo">
+            <h3>Starbucks Coffee</h3>
+            <div class="rating">
+              <span><i class="fa-solid fa-star"></i>4.3</span
+              ><span> 30-45 mins</span>
+            </div>
+            <p>
+              Drinks, Desserts, Fast Food<br />
+              Ernakulam, Kochi
+            </p>
+
+            <a href="#" class="menuBtn">View Menu</a>
+          </div>
+        </div>
+
+        <div class="restCard">
+          <img
+            class="restImg"
+            src="./assets/burgerking2.jpg"
+            alt="burger king outlet"
+          />
+          <div class="restInfo">
+            <h3>Burger King</h3>
+            <div class="rating">
+              <span><i class="fa-solid fa-star"></i>4.5</span
+              ><span> 35-40 mins</span>
+            </div>
+            <p>
+              Bugers, American<br />
+              MG Road, Kochi
+            </p>
+
+            <a href="#" class="menuBtn">View Menu</a>
+          </div>
+        </div>
+
+        <div class="restCard">
+          <img
+            class="restImg"
+            src="./assets/chinesewok2.jpg"
+            alt="chinese wok restaurant"
+          />
+          <div class="restInfo">
+            <h3>Chinese Wok</h3>
+            <div class="rating">
+              <span><i class="fa-solid fa-star"></i>4.2</span
+              ><span> 30-35 mins</span>
+            </div>
+            <p>
+              Chinese, Asian, Tibetan<br />
+              MG Road, Kochi
+            </p>
+
+            <a href="#" class="menuBtn">View Menu</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="offers">
+      <div class="offerContainer">
+        <img
+          class="offerImg"
+          src="./assets/fast-food-banner-png-0.png"
+          alt="an image of fast food"
+        />
+        <div class="offerContent">
+          <p class="offerHead">LIMITED TIME OFFER</p>
+
+          <h2>20% OFF</h2>
+
+          <h3>On Your First Order</h3>
+
+          <p>Save More . Eat More .</p>
+
+          <div class="offerCode">Use Code: <strong>FIRST20</strong></div> <br>
+
+          <a href="#restaurants" class="offerBtn"> Order Now </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About QuickBite</h2>
+      <p class="aboutContent">
+        QuickBite was built to make finding great food fast and effortless. From
+        your favorite local spots to citywide favorites, we bring it all
+        straight to your door — fresh, fast, and hassle-free.
+      </p>
+
+      <div class="aboutCardContainer">
+        <div class="aboutCard">
+          <i class="fa-solid fa-bolt"></i>
+          <h3>Fast Delivery</h3>
+          <p>Average delivery in under 30 minutes</p>
+        </div>
+
+        <div class="aboutCard">
+          <i class="fa-solid fa-utensils"></i>
+          <h3>Wide Variety</h3>
+          <p>500+ restaurants across every cuisine</p>
+        </div>
+
+        <div class="aboutCard">
+          <i class="fa-solid fa-tag"></i>
+          <h3>Best Prices</h3>
+          <p>Exclusive deals you won't find elsewhere</p>
+        </div>
+
+        <div class="aboutCard">
+          <i class="fa-solid fa-shield-halved"></i>
+          <h3>Safe & Secure</h3>
+          <p>Contactless delivery, secure payments</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+
+      <p class="contactContent">
+        Have a question or need help with your order? We'd love to hear from
+        you.
+      </p>
+
+      <div class="contactInfo">
+        <div class="contactItem">
+          <i class="fa-solid fa-location-dot"></i>
+          <h3>Visit Us</h3>
+          <p>Kochi, Kerala, India</p>
+        </div>
+
+        <div class="contactItem">
+          <i class="fa-solid fa-phone"></i>
+          <h3>Call Us</h3>
+          <p>+91 98765 43210</p>
+        </div>
+
+        <div class="contactItem">
+          <i class="fa-solid fa-envelope"></i>
+          <h3>Email Us</h3>
+          <p>hello@quickbite.com</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footerContainer">
+        <img class="logo" src="./assets/logo.png" alt=" QuickBite logo" />
+        <div class="footerLinks">
+          <h3>Quick Links</h3>
+
+          <a href="#home">Home</a>
+          <a href="#restaurants">Restaurants</a>
+          <a href="#offers">Offers</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footerContact">
+            <h3>Contact</h3>  
+            <div class="footerCntItem">
+            <i class="fa-solid fa-location-dot"></i>
+            <p>Kochi, Kerala, India</p>
+            </div>
+            <div class="footerCntItem">
+            <i class="fa-solid fa-phone"></i>
+            <p>+91 98765 43210</p>
+            </div>
+            <div class="footerCntItem">
+            <i class="fa-solid fa-envelope"></i>
+            <p>hello@quickbite.com</p>
+            </div>
+        </div>
+
+        <div class="footerSocial">
+          <h3>Follow Us</h3>
+
+          <div class="iconParent">
+            <div class="iconContainer">
+              <a href="#">
+                <i class="fa-brands fa-linkedin"></i>
+              </a>
+            </div>
+
+            <div class="iconContainer">
+              <a href="#">
+                <i class="fa-brands fa-x-twitter"></i>
+              </a>
+            </div>
+
+            <div class="iconContainer">
+              <a href="#">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+            </div>
+
+            <div class="iconContainer">
+              <a href="#">
+                <i class="fa-brands fa-whatsapp"></i>
+              </a>
+            </div>
+
+            <div class="iconContainer">
+              <a href="#"> <i class="fa-solid fa-envelope"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="copyright">
+        <p>
+          By continuing past this page, you agree to our Terms of Service,
+          Cookie Policy, Privacy Policy and Content Policies. All trademarks are
+          properties of their respective owners <br />
+          2026 &copy; QuikBite Ltd. All Rights Reserved
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
